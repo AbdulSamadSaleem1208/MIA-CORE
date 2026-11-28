@@ -1,0 +1,9 @@
+.journey-guide{width:min(100%,720px);margin:38px auto 0;padding:20px 24px 17px;border:1px solid #c9a76a38;background:linear-gradient(135deg,#17130fbb,#0c0b09dc);box-shadow:0 18px 55px #0005;text-align:left;backdrop-filter:blur(12px)}
+.journey-guide-heading{display:flex;align-items:center;gap:12px;color:#b9aa8d;font-size:8px;letter-spacing:.2em}
+.journey-guide-heading i{height:1px;flex:1;background:linear-gradient(90deg,#c9a76a66,transparent)}
+.journey-guide ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:17px 0 0;padding:0;list-style:none}
+.journey-guide li{display:flex;align-items:flex-start;gap:10px;color:#c9c1b4;font-size:12px;line-height:1.65}
+.journey-guide li p{margin:0}
+.journey-guide .guide-number{padding-top:1px;color:#c9a76a;font-size:9px;letter-spacing:.1em}
+.journey-guide strong{color:#f0dfbb;font-weight:600}
+@media(max-width:680px){.journey-guide{margin-top:28px;padding:17px 16px}.journey-guide ol{grid-template-columns:1fr;gap:11px;margin-top:14px}.journey-guide li{font-size:12px}}
