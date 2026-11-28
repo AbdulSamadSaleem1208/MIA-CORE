@@ -1,0 +1,113 @@
+/* Optional blush-light palette and the new care chapter */
+body,main>section{transition:background 1s ease,color .65s ease}
+.nav-actions{display:flex;align-items:center;gap:24px}
+.blush-toggle{display:flex;align-items:center;gap:8px;padding:9px 11px;border:1px solid #d9a9b72b;background:#e9bec30a;color:#c1a6ae;font:400 8px var(--sans);letter-spacing:.14em;cursor:pointer;transition:background .35s,border-color .35s,color .35s,box-shadow .35s}
+.blush-toggle:hover{border-color:#e8b9ca99;color:#f2d9e3;box-shadow:0 0 24px #e7a9c21c}
+.blush-toggle-icon{font-size:12px;color:#e3a4b8;transition:transform .7s}
+.blush-toggle[aria-pressed="true"] .blush-toggle-icon{transform:rotate(90deg) scale(1.15)}
+.blush-petals{position:fixed;z-index:14;inset:0;overflow:hidden;pointer-events:none;opacity:0;transition:opacity 1s ease}
+body.blush-mode .blush-petals{opacity:.78}
+.blush-petals i{position:absolute;top:-25px;left:var(--petal-left);width:8px;height:13px;border-radius:100% 0 100% 0;background:linear-gradient(145deg,#ffe8f0,#d98da9);opacity:.55;filter:drop-shadow(0 0 8px #eda9bf55);transform:rotate(25deg);animation:petal-drift var(--petal-time) linear var(--petal-delay) infinite}
+.blush-petals i:nth-child(1){--petal-left:7%;--petal-time:14s;--petal-delay:-8s}.blush-petals i:nth-child(2){--petal-left:18%;--petal-time:19s;--petal-delay:-14s;width:6px;height:10px}.blush-petals i:nth-child(3){--petal-left:33%;--petal-time:17s;--petal-delay:-5s}.blush-petals i:nth-child(4){--petal-left:47%;--petal-time:22s;--petal-delay:-17s;width:6px;height:10px}.blush-petals i:nth-child(5){--petal-left:62%;--petal-time:16s;--petal-delay:-10s}.blush-petals i:nth-child(6){--petal-left:76%;--petal-time:20s;--petal-delay:-3s;width:7px;height:11px}.blush-petals i:nth-child(7){--petal-left:91%;--petal-time:18s;--petal-delay:-12s}.blush-petals i:nth-child(8){--petal-left:54%;--petal-time:25s;--petal-delay:-21s;width:5px;height:8px}.blush-petals i:nth-child(9){--petal-left:25%;--petal-time:24s;--petal-delay:-19s;width:5px;height:9px}
+@keyframes petal-drift{0%{transform:translate3d(0,-5vh,0) rotate(15deg);opacity:0}12%{opacity:.5}55%{transform:translate3d(35px,55vh,0) rotate(220deg)}88%{opacity:.35}100%{transform:translate3d(-20px,110vh,0) rotate(420deg);opacity:0}}
+body.blush-mode{--ink:#fff7fa;--ink2:#fff3f7;--panel:#fff0f5;--cream:#553e48;--muted:#826b75;--gold:#bf6e8a;--gold-light:#a95275;background:#fff7fa;color:#553e48}
+body.blush-mode .site-nav{border-color:#a8567419}
+body.blush-mode .nav-note{color:#806a73}
+body.blush-mode .blush-toggle{color:#a95275;background:#e8aabd24;border-color:#c772914d}
+body.blush-mode .blush-toggle:hover{color:#88425e;box-shadow:0 0 28px #d777981c}
+body.blush-mode .hero{background:radial-gradient(ellipse at 50% 40%,#f4d6df 0%,#fff7fa 57%,#fff7fa 100%)}
+body.blush-mode .hero-name{color:#523846;text-shadow:0 12px 75px #ba6b8a22}
+body.blush-mode .eyebrow,body.blush-mode .hero-dear,body.blush-mode .hero-subtitle{color:#795e68}
+body.blush-mode .hero-quote{color:#644d57}
+body.blush-mode .hero-foot,body.blush-mode .hero-side-note{color:#957e87}
+body.blush-mode .hero-halo{background:radial-gradient(circle,#d783a40d 0%,#c86d9108 38%,transparent 69%)}
+body.blush-mode .hero-halo:before,body.blush-mode .hero-halo:after,body.blush-mode .hero-halo i,body.blush-mode .hero-halo b{border-color:#bd6f8b2c}
+body.blush-mode .chapter-one,body.blush-mode .strength,body.blush-mode .timeline,body.blush-mode .secret-section{background:#fff7fa}
+body.blush-mode .chapter-index,body.blush-mode .overline{color:#886d77}
+body.blush-mode .chapter-index i{background:#bf6e8a60}
+body.blush-mode .chapter-body h2,body.blush-mode .giant-word,body.blush-mode .strength h2,body.blush-mode .timeline-heading h2,body.blush-mode .timeline-item h3{color:#523e47}
+body.blush-mode .split-copy,body.blush-mode .strength-footer,body.blush-mode .timeline-line{border-color:#8c52651a}
+body.blush-mode .prose,body.blush-mode .strength-copy,body.blush-mode .timeline-item p{color:#79666e}
+body.blush-mode .prose .bold-line,body.blush-mode .strength-copy .gold-sentence{color:#553e48}
+body.blush-mode .promise{background:radial-gradient(ellipse at 50% 50%,#f8dce5 0%,transparent 64%),#fff1f5}
+body.blush-mode .promise-orbit{border-color:#b75f7f1b}
+body.blush-mode .promise-orbit i{border-color:#b75f7f17}
+body.blush-mode .promise h2{color:#553e48}
+body.blush-mode .promise h2.forever{color:#a65073;text-shadow:0 0 65px #bd679322}
+body.blush-mode .promise-copy,body.blush-mode .quiet-copy,body.blush-mode .effort-copy,body.blush-mode .dentist-copy{color:#79666e}
+body.blush-mode .forever-line,body.blush-mode .quiet-signature,body.blush-mode .signature,body.blush-mode .final-signature{color:#a65073!important}
+body.blush-mode .promise-stamp{color:#a65073;border-color:#a6507338}
+body.blush-mode .quiet-section{background:radial-gradient(ellipse at 72% 65%,#f5cfda 0%,transparent 43%),#fff7fa}
+body.blush-mode .quiet-inner h2,body.blush-mode .quiet-mantra{color:#523e47}
+body.blush-mode .quiet-glow{background:radial-gradient(circle,#e3a1b31d,transparent 68%)}
+body.blush-mode .strength h2 em,body.blush-mode .quiet-inner h2 em{color:#b2617f}
+body.blush-mode .strength-footer{color:#806a73}
+body.blush-mode .effort{background:radial-gradient(ellipse at 80% 45%,#f7dce4 0%,transparent 48%),#fff7fa}
+body.blush-mode .effort-mantra{color:#a65073}
+body.blush-mode .effort-bottom{color:#79666e;border-color:#8c52651a}
+body.blush-mode .care-for-you{background:radial-gradient(ellipse at 78% 48%,#f2cdd9 0%,transparent 47%),#fff2f6}
+body.blush-mode .care-for-you .chapter-index{color:#896c76}
+body.blush-mode .dentist{background:radial-gradient(ellipse at 50% 42%,#f6d8e1 0%,transparent 49%),#fff7fa}
+body.blush-mode .dentist .future-label,body.blush-mode .dentist h2,body.blush-mode .dentist-tags{color:#604a54;text-shadow:none}
+body.blush-mode .dentist-backdrop .tooth-orbit{border-color:#b75f7f28}
+body.blush-mode .dentist-backdrop .tooth-icon{opacity:.13;filter:drop-shadow(0 0 50px #d17a9a30)}
+body.blush-mode .dentist-copy .affirmation{color:#604a54}
+body.blush-mode .timeline-item h3{color:#604a54}
+body.blush-mode .timeline-end{color:#795e68}
+body.blush-mode .letter-section{background:radial-gradient(ellipse at 75% 65%,#f2d2dc 0%,transparent 42%),#fff7fa}
+body.blush-mode .letter-intro h2,body.blush-mode .letter-intro>p:last-child{color:#604a54}
+body.blush-mode .secret-section{background:#fff0f5}
+body.blush-mode .secret-button{color:#604452;border-color:#bc6a8859}
+body.blush-mode .secret-hint{color:#917580}
+body.blush-mode .finale{background:radial-gradient(ellipse at 50% 38%,#f3d4de 0%,transparent 51%),#fff7fa}
+body.blush-mode .final-halo{border-color:#bd6f8b31;box-shadow:inset 0 0 100px #bf9b4a08,0 0 120px #bf9b4a0c}
+body.blush-mode .final-name,body.blush-mode .final-stack{color:#553e48;text-shadow:none}
+body.blush-mode .final-letter{color:#79666e}
+body.blush-mode .final-letter b{color:#604452}
+body.blush-mode .final-dedication,body.blush-mode .final-footer{color:#896f79}
+body.blush-mode .final-footer a{color:#a65073}
+body.blush-mode .last-heart em{color:#694e59}
+.care-for-you{position:relative;padding:125px 12vw 115px;background:radial-gradient(ellipse at 78% 48%,#2a1d20 0%,transparent 48%),#11100f;overflow:hidden}
+.care-layout{max-width:1100px;margin:95px auto 0;display:grid;grid-template-columns:1fr .94fr;gap:8vw;align-items:center;position:relative;z-index:1}
+.care-copy h2{font-size:clamp(67px,9vw,106px);line-height:.87;margin:24px 0 32px;letter-spacing:-.02em}
+.care-copy h2 em{font-weight:400;color:var(--gold-light)}
+.care-copy h2 span{color:var(--gold)}
+.care-message{max-width:490px;font:400 19px/1.48 var(--serif);color:#bdb4ab}
+.care-message p{margin:0 0 13px}
+.care-message .gold-sentence{font-size:23px}
+.care-final{font-style:italic;color:var(--gold-light);font-size:23px;margin-top:22px!important}
+.care-final span{color:var(--gold)}
+.care-photo{margin:0;padding:10px;background:#171310;border:1px solid #c2a26648;box-shadow:0 25px 80px #0008,0 0 55px #c78e9b0d;transform:rotate(1.1deg);animation:photo-drift 9s ease-in-out infinite}
+.care-photo img{display:block;width:100%;aspect-ratio:1.03;object-fit:cover;filter:saturate(.83);transition:filter .7s,transform .9s}
+.care-photo:hover img{filter:saturate(1);transform:scale(1.018)}
+.care-photo figcaption{display:flex;justify-content:space-between;padding:12px 5px 4px;color:#b5a58b;font-size:7px;letter-spacing:.19em}
+.care-whisper{position:absolute;right:4vw;bottom:35px;writing-mode:vertical-rl;color:#a48a6955;font-size:7px;letter-spacing:.22em}
+@keyframes photo-drift{0%,100%{transform:translateY(0) rotate(1.1deg)}50%{transform:translateY(-10px) rotate(.3deg)}}
+.dentist-photo{width:min(100%,460px);margin:26px auto 30px;padding:8px;border:1px solid #bea36951;background:#15130f;box-shadow:0 18px 55px #0007;overflow:hidden}
+.dentist-photo img{width:100%;display:block;aspect-ratio:1.78;object-fit:cover;filter:saturate(.84);animation:dental-glow 8s ease-in-out infinite alternate}
+.dentist-photo figcaption{display:flex;justify-content:space-between;padding:10px 3px 2px;font-size:7px;letter-spacing:.18em;color:#b4a686}
+.dentist-photo figcaption span{color:var(--gold)}
+@keyframes dental-glow{from{filter:saturate(.74) brightness(.9)}to{filter:saturate(.97) brightness(1.03)}}
+body.blush-mode .care-copy h2{color:#553e48}
+body.blush-mode .care-copy h2 em{color:#ad5878}
+body.blush-mode .care-message{color:#765e68}
+body.blush-mode .care-photo,body.blush-mode .dentist-photo{border-color:#c4739145;background:#fffafd;box-shadow:0 20px 60px #b65e791c}
+body.blush-mode .care-photo figcaption,body.blush-mode .dentist-photo figcaption{color:#936b7a}
+@media(max-width:760px){
+  .nav-actions{gap:10px}
+  .blush-toggle{font-size:7px;padding:8px 7px;gap:5px;letter-spacing:.1em}
+
+  .care-for-you{padding:85px 7vw 95px}
+  .care-layout{grid-template-columns:1fr;gap:40px;margin-top:75px}
+  .care-copy h2{font-size:clamp(65px,12vw,90px)}
+  .care-message{font-size:18px}
+  .care-photo{max-width:520px;width:100%;justify-self:center}
+  .care-photo img{aspect-ratio:1.2}
+  .care-whisper{right:4vw;bottom:15px;font-size:6px}
+  .dentist-photo{width:min(100%,420px);margin:22px auto 26px}
+}
+@media(max-width:390px){.blush-toggle-label{font-size:6px}.nav-actions{gap:7px}}
+@media(prefers-reduced-motion:reduce){
+  .blush-petals{display:none}
+  .care-photo,.dentist-photo img{animation:none}
+}
